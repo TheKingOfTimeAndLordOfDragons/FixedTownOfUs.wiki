@@ -581,3 +581,151 @@ Game Options
 | Rampage Duration | The duration of the Werewolf's Rampage | Time | 25s |
 | Rampage Kill Cooldown | The cooldown of the Werewolf's Kill button | Time | 10s |
 | Werewolf can Vent when Rampaged | Whether the Werewolf can Vent when Rampaged | Toggle | False |
+
+# Impostor Roles
+
+## Escapist
+The Escapist is an Impostor that can teleport to a different location.\
+Once per round the Escapist can Mark a location which they can then escape to later in the round.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Escapist | The percentage probability of the Escapist appearing | Percentage | 0% |
+| Recall Cooldown | The cooldown of the Escapist's Recall button | Time | 25s |
+| Escapist can Vent | Whether the Escapist can Vent | Toggle | False |
+
+## Grenadier
+The Grenadier is an Impostor that can throw smoke grenades.\
+During the game, the Grenadier has the option to throw down a smoke grenade which blinds crewmates so they can't see.\
+However, a sabotage and a smoke grenade can not be active at the same time.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Grenadier | The percentage probability of the Grenadier appearing | Percentage | 0% |
+| Flash Grenade Cooldown | The cooldown of the Grenadier's Flash button | Time | 25s |
+| Flash Grenade Duration | How long the Flash Grenade lasts for | Time | 10s |
+| Flash Radius | How wide the flash radius is | Multiplier | 1x |
+| Indicate Flashed Crewmates | Whether the Grenadier can see who has been flashed | Toggle | False |
+| Grenadier can Vent | Whether the Grenadier can Vent | Toggle | False |
+
+## Morphling
+The Morphling is an Impostor that can Morph into another player.\
+At the beginning of the game and after every meeting, they can choose someone to Sample.\
+They can then Morph into that person at any time for a limited amount of time.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Morphling | The percentage probability of the Morphling appearing | Percentage | 0% |
+| Morph Cooldown | The cooldown of the Morphling's Morph button | Time | 25s |
+| Morph Duration | How long the Morph lasts for | Time | 10s |
+| Morphling can Vent | Whether the Morphling can Vent | Toggle | False |
+
+## Swooper
+The Swooper is an Impostor that can temporarily turn invisible.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Swooper | The percentage probability of the Swooper appearing | Percentage | 0% |
+| Swooper Cooldown | The cooldown of the Swooper's Swoop button | Time | 25s |
+| Swooper Duration | How long the Swooping lasts for | Time | 10s |
+| Swooper can Vent | Whether the Swooper can Vent | Toggle | False |
+
+## Venerer
+The Venerer is an Impostor that gains abilities through killing.\
+After their first kill, the Venerer can camouflage themself.\
+After their second kill, the Venerer can sprint.\
+After their third kill, every other player is slowed while their ability is activated.\
+All abilities are activated by the one button and have the same duration.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Venerer | The percentage probability of the Venerer appearing | Percentage | 0% |
+| Ability Cooldown | The cooldown of the Venerer's Ability button | Time | 25s |
+| Ability Duration | How long the Venerer's ability lasts for | Time | 10s |
+| Sprint Speed | How fast the speed increase of the Venerer is when sprinting | Multiplier | 1.25x |
+| Freeze Speed | How slow the speed decrease of other players is when the Venerer's ability is active | Multiplier | 0.75x |
+
+## Bomber
+The Bomber is an Impostor who has the ability to plant bombs instead of kill.\
+After a bomb is planted, the bomb will detonate a fixed time period as per settings.\
+Once the bomb detonates it will kill all crewmates (and Impostors!) inside the radius.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Bomber | The percentage probability of the Bomber appearing | Percentage | 0% |
+| Detonate Delay | The delay of the detonation after bomb has been planted | Time | 5s |
+| Max Kills In Detonation | Maximum number of kills in the detonation | Time | 5s |
+| Detonate Radius | How wide the detonate radius is | Multiplier | 0.25x |
+| Bomber can Vent | Whether the Bomber can Vent | Toggle | False |
+
+## Traitor
+If all Impostors die before a certain point in the game, a random crewmate is selected to become the Traitor.\
+The Traitor has no additional abilities and their job is simply to avenge the dead Impostors.\
+Once this player has turned into the Traitor their alliance sits with the Impostors.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Traitor | The percentage probability of the Traitor appearing | Percentage | 0% |
+| Latest Spawn | The minimum number of people alive when a Traitor can spawn | Number | 5 |
+| Traitor Won't Spawn if Neutral Killing are Alive | Whether the Traitor won't spawn if any Neutral Killing roles are alive | Toggle | False |
+
+## Warlock
+The Warlock is an Impostor that can charge up their kill button.\
+Once activated the Warlock can use their kill button infinitely until they run out of charge.\
+However, they do not need to fully charge their kill button to use it.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Warlock | The percentage probability of the Warlock appearing | Percentage | 0% |
+| Time It Takes To Fully Charge | The time it takes to fully charge the Warlock's Kill Button | Time | 25s |
+| Time It Takes To Use Full Charge | The maximum duration a charge of the Warlock's Kill Button lasts | Time | 1s |
+
+## Blackmailer
+The Blackmailer is an Impostor that can silence people in meetings.\
+During each round, the Blackmailer can go up to someone and blackmail them.\
+This prevents the blackmailed person from speaking during the next meeting.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Blackmailer | The percentage probability of the Blackmailer appearing | Percentage | 0% |
+| Initial Blackmail Cooldown | The initial cooldown of the Blackmailer's Blackmail button | Time | 10s |
+
+## Janitor
+The Janitor is an Impostor that can clean up bodies.\
+Both their Kill and Clean ability have a shared cooldown, meaning they have to choose which one they want to use.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Janitor | The percentage probability of the Janitor appearing | Percentage | 0% |
+
+## Miner
+The Miner is an Impostor that can create new vents.\
+These vents only connect to each other, forming a new passway.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Miner | The percentage probability of the Miner appearing | Percentage | 0% |
+| Mine Cooldown | The cooldown of the Miner's Mine button | Time | 25s |
+
+## Undertaker
+The Undertaker is an Impostor that can drag and drop bodies.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Undertaker | The percentage probability of the Undertaker appearing | Percentage | 0% |
+| Undertaker Drag Cooldown | The cooldown of the Undertaker Drag ability | Time | 25s |
+| Undertaker Speed While Dragging | How fast the Undertaker moves while dragging a body in comparison to normal | Multiplier | 0.75x |
+| Undertaker can Vent | Whether the Undertaker can Vent | Toggle | False |
+| Undertaker can Vent while Dragging | Whether the Undertaker can Vent when they are Dragging a Body | Toggle | False |
