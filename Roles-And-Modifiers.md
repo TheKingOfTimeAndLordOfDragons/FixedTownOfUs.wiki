@@ -32,7 +32,8 @@ The Aurial is a Crewmate that can see the Auras of other players.\
 At the beginning of the game all players are white, once radiated enough the Aurial can see their alignment.\
 Green is Crewmate, Grey is Neutral and Red is Impostor.\
 However, as a consequence the Aurial cannot see who is who.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Aurial | The percentage probability of the Aurial appearing | Percentage | 0% |
@@ -48,7 +49,8 @@ The Detective must first find a body and inspect it.\
 During the same or following rounds the Detective can then examine players to see if they were the killer.\
 If the examined player is the killer they will receive a red flash, else the flash will be green.\
 If the killer of the inspected player dies, the following round the examine button will disable indicating to the Detective the killer is dead.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Detective | The percentage probability of the Detective appearing | Percentage | 0% |
@@ -62,7 +64,8 @@ If the killer of the inspected player dies, the following round the examine butt
 The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
 Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
 However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Haunter | The percentage probability of the Haunter appearing | Percentage | 0% |
@@ -75,7 +78,7 @@ However, if the Haunter is clicked they lose their ability to reveal Impostors a
 The Investigator is a Crewmate that can see the footprints of players.\
 Every footprint disappears after a set amount of time.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Investigator | The percentage probability of the Investigator appearing | Percentage | 0% |
@@ -88,7 +91,8 @@ Every footprint disappears after a set amount of time.
 ## Mystic
 The Mystic is a Crewmate that gets an alert revealing when someone has died.\
 On top of this, the Mystic briefly gets an arrow pointing in the direction of the body.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Mystic | The percentage probability of the Mystic appearing | Percentage | 0% |
@@ -99,7 +103,8 @@ The Oracle is a Crewmate that can get another player to confess information to t
 The Oracle has 3 abilities, the first is that when they die, the person confessin to them will reveal their alignment.\
 The second, is that every meeting the Oracle receives a confession about who might be evil.\
 The final ability is giving a blessing to the person confessing to them, with this the confessing player gains vote immunity!
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Oracle | The percentage probability of the Oracle appearing | Percentage | 0% |
@@ -113,7 +118,8 @@ The final ability is giving a blessing to the person confessing to them, with th
 The Seer is a Crewmate that can reveal the alliance of other players.\
 Based on settings, the Seer can find out whether a player is a Good or an Evil role.\
 A player's name will change color depending on faction and role.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Seer | The percentage probability of the Seer appearing | Percentage | 0% |
