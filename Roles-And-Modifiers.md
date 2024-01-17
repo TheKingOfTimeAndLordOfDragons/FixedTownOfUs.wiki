@@ -134,7 +134,8 @@ Game Options
 The Snitch is a Crewmate that can get arrows pointing towards the Impostors, once all their tasks are finished.\
 The names of the Impostors will also show up as red on their screen.\
 However, when they only have a single task left, the Impostors get an arrow pointing towards the Snitch.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Snitch | The percentage probability of the Snitch appearing | Percentage | 0% |
@@ -146,7 +147,8 @@ However, when they only have a single task left, the Impostors get an arrow poin
 ## Spy
 The Spy is a Crewmate that gains more information when on the Admin Table.\
 On Admin Table, the Spy can see the colors of every person on the map.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Spy | The percentage probability of the Spy appearing | Percentage | 0% |
@@ -155,7 +157,8 @@ On Admin Table, the Spy can see the colors of every person on the map.
 ## Tracker
 The Tracker is a Crewmate that can track other players by tracking them during a round.\
 Once they track someone, an arrow is continuously pointing to them, which updates in set intervals.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Tracker | The percentage probability of the Tracker appearing | Percentage | 0% |
@@ -169,7 +172,8 @@ The Trapper is a Crewmate that can place traps around the map.\
 When players enter a trap they trigger the trap.\
 In the following meeting, all players who triggered a trap will have their role displayed to the trapper.\
 However, this is done so in a random order, not stating who entered the trap, nor what role a specific player is.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Trapper | The percentage probability of the Trapper appearing | Percentage | 0% |
@@ -184,7 +188,8 @@ However, this is done so in a random order, not stating who entered the trap, no
 The Sheriff is a Crewmate that has the ability to eliminate the Impostors using their kill button.\
 However, if they kill a Crewmate or a Neutral player they can't kill, they instead die themselves.
 
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Sheriff | The percentage probability of the Sheriff appearing | Percentage | 0% |
@@ -206,7 +211,7 @@ The Vampire Hunter is a Crewmate role which can hunt Vampires.\
 Their job is to kill all Vampires.\
 Once all Vampires are dead they turn into a different Crewmate role after the following meeting.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Vampire Hunter | The percentage probability of the Vampire Hunter appearing | Percentage | 0% |
@@ -219,7 +224,8 @@ Once all Vampires are dead they turn into a different Crewmate role after the fo
 ## Veteran
 The Veteran is a Crewmate that can go on alert.\
 When the Veteran is on alert, anyone, whether crew, neutral or impostor, if they interact with the Veteran, they die.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Veteran | The percentage probability of the Veteran appearing | Percentage | 0% |
@@ -231,7 +237,8 @@ When the Veteran is on alert, anyone, whether crew, neutral or impostor, if they
 ## Vigilante
 The Vigilante is a Crewmate that can kill during meetings.\
 During meetings, the Vigilante can choose to kill someone by guessing their role, however, if they guess incorrectly, they die instead.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Vigilante | The percentage probability of the Vigilante appearing | Percentage | 0% |
@@ -247,7 +254,8 @@ The Altruist is a Crewmate that is capable of reviving dead players.\
 Upon finding a dead body, the Altruist can hit their revive button, risking sacrificing themselves for the revival of another player.\
 If enabled, the dead body disappears, so only the Altruist's body remains at the scene.\
 After a set period of time, the player will be resurrected, if the revival isn't interrupted.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Altruist | The percentage probability of the Altruist appearing | Percentage | 0% |
@@ -260,7 +268,7 @@ A Shielded player cannot be killed by anyone, unless by suicide.\
 If the Medic reports a dead body, they can get a report containing clues to the Killer's identity.\
 A report can contain the name of the killer or the color type (Darker/Lighter)
 
-### Colors
+Colors
 | Darker | Lighter |
 |:----------:|:----------:|
 | Red | Pink |
@@ -282,7 +290,7 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 | Tawny | Gold |
 | | Rainbow |
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Medic | The percentage probability of the Medic appearing | Percentage | 0% |
@@ -297,7 +305,7 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 The Engineer is a Crewmate that can fix sabotages from anywhere on the map.\
 They can use vents to get across the map easily.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Engineer | The percentage probability of the Engineer appearing | Percentage | 0% |
@@ -309,7 +317,7 @@ During meetings the Imitator can select who they are going to imitate the follow
 They can choose to use each dead players as many times as they wish.\
 It should be noted the Imitator can not imitate all crew roles.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Imitator | The percentage probability of the Imitator appearing | Percentage | 0% |
@@ -319,7 +327,7 @@ The Mayor is a Crewmate that can reveal themself to everyone.\
 Once revealed the Mayor cannot be assassinated, gains an additional 2 votes and everyone can see that they are the Mayor.\
 As a consequence of revealing, they have half vision when lights are on.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Mayor | The percentage probability of the Mayor appearing | Percentage | 0% |
@@ -330,7 +338,7 @@ During each round the Medium has an ability called Mediate.\
 If the Medium uses this ability and no one is dead, nothing will happen.\
 However, if someone is dead, the Medium and the dead player will be able to see each other and communicate from beyond the grave!
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Medium | The percentage probability of the Medium appearing | Percentage | 0% |
@@ -343,7 +351,7 @@ However, if someone is dead, the Medium and the dead player will be able to see 
 The Prosecutor is a Crewmate that can once per game prosecute a player which results in them being exiled that meeting.\
 The Prosecutor can also see votes non-anonymously.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Prosecutor | The percentage probability of the Prosecutor appearing | Percentage | 0% |
@@ -353,7 +361,7 @@ The Prosecutor can also see votes non-anonymously.
 The Swapper is a Crewmate that can swap the votes on 2 players during a meeting.\
 All the votes for the first player will instead be counted towards the second player and vice versa.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Swapper | The percentage probability of the Swapper appearing | Percentage | 0% |
@@ -363,7 +371,7 @@ All the votes for the first player will instead be counted towards the second pl
 The Transporter is a Crewmate that can change the locations of two random players at will.\
 Players who have been transported are alerted with a blue flash on their screen.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Transporter | The percentage probability of the Transporter appearing | Percentage | 0% |
@@ -377,7 +385,7 @@ They have zero tasks and are essentially roleless.\
 However, they can remember a role by finding a dead player.\
 Once they remember their role, they go on to try win with their new win condition.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Amnesiac | The percentage probability of the Amnesiac appearing | Percentage | 0% |
@@ -389,7 +397,7 @@ The Guardian Angel is a Neutral role which aligns with the faction of their targ
 Their job is to protect their target at all costs.\
 If their target loses, they lose.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Guardian Angel | The percentage probability of the Guardian Angel appearing | Percentage | 0% |
@@ -407,7 +415,7 @@ If their target loses, they lose.
 The Survivor is a Neutral role which can win by simply surviving.\
 However, if Lovers, or a Neutral Evil role wins the game, the survivor loses.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Survivor | The percentage probability of the Survivor appearing | Percentage | 0% |
@@ -421,7 +429,8 @@ The Doomsayer is a Neutral role with its own win condition.\
 Their goal is to assassinate a certain number of players.\
 Once done so they win the game.\
 They have an additional observe ability that hints towards certain player's roles.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Doomsayer | The percentage probability of the Doomsayer appearing | Percentage | 0% |
@@ -437,7 +446,8 @@ They have an additional observe ability that hints towards certain player's role
 The Executioner is a Neutral role with its own win condition.\
 Their goal is to vote out a player, specified in the beginning of a game.\
 If that player gets voted out, they win the game.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Executioner | The percentage probability of the Executioner appearing | Percentage | 0% |
@@ -450,7 +460,7 @@ The Jester is a Neutral role with its own win condition.\
 If they are voted out after a meeting, the game finishes and they win.\
 However, the Jester does not win if the Crewmates, Impostors or another Neutral role wins.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Jester | The percentage probability of the Jester appearing | Percentage | 0% |
@@ -462,7 +472,8 @@ However, the Jester does not win if the Crewmates, Impostors or another Neutral 
 ## Phantom
 The Phantom is a Neutral role with its own win condition.\
 They become half-invisible when they die and has to complete all their tasks without getting caught.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Phantom | The percentage probability of the Phantom appearing | Percentage | 0% |
@@ -474,7 +485,8 @@ The Arsonist is a Neutral role with its own win condition.\
 They have two abilities, one is to douse other players with gasoline.\
 The other is to ignite all doused players.\
 The Arsonist needs to be the last killer alive to win the game.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Arsonist | The percentage probability of the Arsonist appearing | Percentage | 0% |
@@ -489,7 +501,8 @@ The Juggernaut's special ability is that their kill cooldown reduces with each k
 This means in theory the Juggernaut can have a 0 second kill cooldown!\
 The Juggernaut is also a hidden role, meaning it will show up randomly and can not be toggled by percentages like other roles.\
 The Juggernaut needs to be the last killer alive to win the game.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Juggernaut Kill Cooldown | The initial cooldown of the Juggernaut's Kill button | Time | 25s |
@@ -503,7 +516,8 @@ Once infected, the infected player can go and infect other players via interacti
 Once all players are infected, the Plaguebearer becomes Pestilence.\
 The Pestilence is a unkillable force which can only be killed by being voted out, even their lover dying won't kill them.\
 The Plaguebearer or Pestilence needs to be the last killer alive to win the game.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Plaguebearer | The percentage probability of the Plaguebearer appearing | Percentage | 0% |
@@ -518,7 +532,7 @@ The Glitch can Hack players, resulting in them being unable to report bodies and
 Hacking prevents the hacked player from doing anything but walk around the map.\
 The Glitch can Mimic someone, which results in them looking exactly like the other person.
 
-### Game Options
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | The Glitch | The percentage probability of The Glitch appearing | Percentage | 0% |
@@ -535,7 +549,8 @@ The Vampire is a Neutral role with its own win condition.\
 The Vampire can convert or kill other players by biting them.\
 If the bitten player was a Crewmate they will turn into a Vampire (unless there are 2 Vampires alive)\
 Else they will kill the bitten player.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Vampire | The percentage probability of the Vampire appearing | Percentage | 0% |
@@ -553,7 +568,8 @@ Although the Werwolf has a kill button, they can't use it unless they are Rampag
 Once the Werewolf rampages they gain Impostor vision and the ability to kill.\
 However, unlike most killers their kill cooldown is really short.\
 The Werewolf needs to be the last killer alive to win the game.
-### Game Options
+
+Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Werewolf | The percentage probability of the Werewolf appearing | Percentage | 0% |
