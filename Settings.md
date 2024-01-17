@@ -1,5 +1,6 @@
 # Game Modes Table
 | Game Mode |
+|:-------------:|
 | [Classic](#classic-game-mode-settings) |
 | [All Any](#all-any-settings) |
 | [Killing only](#killing-only-settings) |
