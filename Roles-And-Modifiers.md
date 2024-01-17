@@ -1,0 +1,557 @@
+## Role and Modifier Table 
+
+| **Crewmate Roles** | **Neutral Roles** | **Impostor Roles** | **Crewmate Modifiers** | **Global Modifiers** | **Impostor Modifiers** | **Game Modes** |
+|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|
+| [Aurial](#aurial) | [Amnesiac](#amnesiac) | [Escapist](#escapist) | [Aftermath](#aftermath) | [Button Barry](#button-barry) | [Disperser](#disperser) | [Classic](#classic-game-mode) |
+| [Detective](#detective) | [Guardian Angel](#guardian-angel) | [Grenadier](#grenadier) | [Bait](#bait) | [Flash](#flash) | [Double Shot](#double-shot) | [All Any](#all-any-game-mode) |
+| [Haunter](#haunter) | [Survivor](#survivor) | [Morphling](#morphling) | [Diseased](#diseased) | [Giant](#giant) | [Underdog](#underdog) | [Killing Only](#killing-only-game-mode) |
+| [Investigator](#investigator) | [Doomsayer](#doomsayer) | [Swooper](#swooper) | [Frosty](#frosty) | [Radar](#radar) | | [Cultist](#cultist) |
+| [Mystic](#mystic) | [Executioner](#executioner) | [Venerer](#venerer) | [Multitasker](#multitasker) | [Lovers](#lovers) | | |
+| [Oracle](#oracle) | [Jester](#jester) | [Bomber](#bomber) | [Torch](#torch) | [Sleuth](#sleuth) | | |
+| [Seer](#seer) | [Phantom](#phantom) | [Traitor](#traitor) | [Tiebreaker](#tiebreaker) | | |
+| [Snitch](#snitch) | [Arsonist](#arsonist) | [Warlock](#warlock) | |
+| [Spy](#spy) | [Juggernaut](#juggernaut) | [Blackmailer](#blackmailer) | |
+| [Tracker](#tracker) | [Plaguebearer](#plaguebearer) | [Janitor](#janitor) | |
+| [Trapper](#trapper) | [The Glitch](#the-glitch) | [Miner](#miner) | |
+| [Sheriff](#sheriff) | [Vampire](#vampire) | [Undertaker](#undertaker) | |
+| [Vampire Hunter](#vampire-hunter) | [Werewolf](#werewolf) | | |
+| [Veteran](#veteran) | | | |
+| [Vigilante](#vigilante) | | | |
+| [Altruist](#altruist) | | | |
+| [Medic](#medic) | | | |
+| [Engineer](#engineer) | | | |
+| [Imitator](#imitator) | | | |
+| [Mayor](#mayor) | | | |
+| [Medium](#medium) | | | |
+| [Prosecutor](#prosecutor) | | | |
+| [Swapper](#swapper) | | | |
+| [Transporter](#transporter) | | | |
+
+## Aurial
+The Aurial is a Crewmate that can see the Auras of other players.\
+At the beginning of the game all players are white, once radiated enough the Aurial can see their alignment.\
+Green is Crewmate, Grey is Neutral and Red is Impostor.\
+However, as a consequence the Aurial cannot see who is who.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Aurial | The percentage probability of the Aurial appearing | Percentage | 0% |
+| Radiate Range | The range of the Aurial's radiation | Multiplier | 1x |
+| Radiate Cooldown | The cooldown of the Aurial's Radiate button | Time | 25s |
+| Radiate See Delay | The duration of time after meetings where the Aurial can't see players | Time | 10s |
+| Radiate Uses To See | The number of times required to radiate to see a player's aura | Number | 3 |
+| Radiate Succeed Chance | The percentage probability of the Aurial successfully radiating someone | Percentage | 100% |
+
+## Detective
+The Detective is a Crewmate that can inspect bodies and then examine players.\
+The Detective must first find a body and inspect it.\
+During the same or following rounds the Detective can then examine players to see if they were the killer.\
+If the examined player is the killer they will receive a red flash, else the flash will be green.\
+If the killer of the inspected player dies, the following round the examine button will disable indicating to the Detective the killer is dead.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Detective | The percentage probability of the Detective appearing | Percentage | 0% |
+| Examine Cooldown | The cooldown of the Detective's Examine button | Time | 25s |
+| Show Detective Reports | Whether the Detective should get information when reporting a body | Toggle | True |
+| Time Where Detective Reports Will Have Role | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's role | Time | 15s |
+| Time Where Detective Reports Will Have Faction | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's faction | Time | 30s |
+| Can Detect Last Killer | Whether the Detective can also detect the last player who killed (resets on round start) | Toggle | False |
+
+## Haunter
+The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
+Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
+However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Haunter | The percentage probability of the Haunter appearing | Percentage | 0% |
+| When Haunter Can Be Clicked | The amount of tasks remaining when the Haunter Can Be Clicked | Number | 5 |
+| Haunter Alert | The amount of tasks remaining when the Impostors are alreted that the Haunter is nearly finished | Number | 1 |
+| Haunter Reveals Neutral Roles | Whether the Haunter also Reveals Neutral Roles | Toggle | False |
+| Who can Click Haunter | Whether even other Crewmates can click the Haunter | All / Non-Crew / Imps Only | All |
+
+## Investigator
+The Investigator is a Crewmate that can see the footprints of players.\
+Every footprint disappears after a set amount of time.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Investigator | The percentage probability of the Investigator appearing | Percentage | 0% |
+| Footprint Size | The size of the footprint on a scale of 1 to 10 | Number | 4 |
+| Footprint Interval | The time interval between two footprints | Time | 0.1s |
+| Footprint Duration | The amount of time that the footprint stays on the ground for | Time | 10s |
+| Anonymous Footprint | When enabled, all footprints are grey instead of the player's colors | Toggle | False |
+| Footprint Vent Visible | Whether footprints near vents are shown | Toggle | False |
+
+## Mystic
+The Mystic is a Crewmate that gets an alert revealing when someone has died.\
+On top of this, the Mystic briefly gets an arrow pointing in the direction of the body.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Mystic | The percentage probability of the Mystic appearing | Percentage | 0% |
+| Arrow Duration | The duration of the arrows pointing to the bodies | Time | 0.1s |
+
+## Oracle
+The Oracle is a Crewmate that can get another player to confess information to them.\
+The Oracle has 3 abilities, the first is that when they die, the person confessin to them will reveal their alignment.\
+The second, is that every meeting the Oracle receives a confession about who might be evil.\
+The final ability is giving a blessing to the person confessing to them, with this the confessing player gains vote immunity!
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Oracle | The percentage probability of the Oracle appearing | Percentage | 0% |
+| Confess Cooldown | The Cooldown of the Oracle's Confess button | Time | 25s |
+| Reveal Accuracy | The percentage probability of the Oracle's confessed player telling the truth | Percentage | 80% |
+| Neutral Benign show up as Evil | Neutral Benign roles show up as Evil | Toggle | False |
+| Neutral Evil show up as Evil | Neutral Evil roles show up as Evil | Toggle | False |
+| Neutral Killing show up as Evil | Neutral Killing roles show up as Evil | Toggle | True |
+
+## Seer
+The Seer is a Crewmate that can reveal the alliance of other players.\
+Based on settings, the Seer can find out whether a player is a Good or an Evil role.\
+A player's name will change color depending on faction and role.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Seer | The percentage probability of the Seer appearing | Percentage | 0% |
+| Seer Cooldown | The Cooldown of the Seer's Reveal button | Time | 25s |
+| Crewmate Killing Roles Are Red | Crewmate Killing roles show up as Red | Toggle | False |
+| Neutral Benign Roles Are Red | Neutral Benign roles show up as Red | Toggle | False |
+| Neutral Evil Roles Are Red | Neutral Evil roles show up as Red | Toggle | False |
+| Neutral Killing Roles Are Red | Neutral Killing roles show up as Red | Toggle | True |
+| Traitor does not swap Colours | The Traitor remains their original colour | Toggle | False |
+
+## Snitch
+The Snitch is a Crewmate that can get arrows pointing towards the Impostors, once all their tasks are finished.\
+The names of the Impostors will also show up as red on their screen.\
+However, when they only have a single task left, the Impostors get an arrow pointing towards the Snitch.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Snitch | The percentage probability of the Snitch appearing | Percentage | 0% |
+| Snitch Sees Neutral Roles | Whether the Snitch also Reveals Neutral Roles | Toggle | False |
+| Tasks Remaining When Revealed | The number of tasks remaining when the Snitch is revealed to Impostors | Number | 1 |
+| Snitch Sees Impostors in Meetings | Whether the Snitch sees the Impostor's names red in Meetings | Toggle | True |
+| Snitch Sees Traitor | Whether the Snitch sees the Traitor | Toggle | True |
+
+## Spy
+The Spy is a Crewmate that gains more information when on the Admin Table.\
+On Admin Table, the Spy can see the colors of every person on the map.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Spy | The percentage probability of the Spy appearing | Percentage | 0% |
+| Who Sees Dead Bodies On Admin | Which players see dead bodies on the admin map | Nobody / Spy / Everyone But Spy / Everyone | Nobody |
+
+## Tracker
+The Tracker is a Crewmate that can track other players by tracking them during a round.\
+Once they track someone, an arrow is continuously pointing to them, which updates in set intervals.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Tracker | The percentage probability of the Tracker appearing | Percentage | 0% |
+| Arrow Update Interval | The time it takes for the arrow to update to the new location of the tracked player | Time | 5s |
+| Track Cooldown | The cooldown on the Tracker's track button | Time | 25s |
+| Tracker Arrows Reset Each Round | Whether Tracker Arrows are removed after each meeting | Toggle | False |
+| Maximum Number of Tracks Per Round | The number of new people they can track each round | Number | 3 |
+
+## Trapper
+The Trapper is a Crewmate that can place traps around the map.\
+When players enter a trap they trigger the trap.\
+In the following meeting, all players who triggered a trap will have their role displayed to the trapper.\
+However, this is done so in a random order, not stating who entered the trap, nor what role a specific player is.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Trapper | The percentage probability of the Trapper appearing | Percentage | 0% |
+| Min Amount of Time in Trap to Register | How long a player must stay in the trap for it to trigger | Time | 1s |
+| Trap Cooldown | The cooldown on the Trapper's trap button | Time | 25s |
+| Traps Removed Each Round | Whether the Trapper's traps are removed after each meeting | Toggle | True |
+| Maximum Number of Traps Per Game | The number of traps they can place in a game | Number | 5 |
+| Trap Size | The size of each trap | Factor | 0.25x |
+| Minimum Number of Roles required to Trigger Trap | The number of players that must enter the trap for it to be triggered | Number | 3 |
+
+## Sheriff
+The Sheriff is a Crewmate that has the ability to eliminate the Impostors using their kill button.\
+However, if they kill a Crewmate or a Neutral player they can't kill, they instead die themselves.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Sheriff | The percentage probability of the Sheriff appearing | Percentage | 0% |
+| Sheriff Miskill Kills Crewmate | Whether the other player is killed if the Sheriff Misfires | Toggle | False |
+| Sheriff Kills Doomsayer | Whether the Sheriff is able to kill the Doomsayer | Toggle | False |
+| Sheriff Kills Executioner | Whether the Sheriff is able to kill the Executioner | Toggle | False |
+| Sheriff Kills Jester | Whether the Sheriff is able to kill the Jester | Toggle | False |
+| Sheriff Kills Arsonist | Whether the Sheriff is able to kill the Arsonist | Toggle | False |
+| Sheriff Kills The Glitch | Whether the Sheriff is able to kill The Glitch | Toggle | False |
+| Sheriff Kills Juggernaut | Whether the Sheriff is able to kill the Juggernaut | Toggle | False |
+| Sheriff Kills Plaguebearer | Whether the Sheriff is able to kill the Plaguebearer | Toggle | False |
+| Sheriff Kills Vampire | Whether the Sheriff is able to kill the Vampire | Toggle | False |
+| Sheriff Kills Werewolf | Whether the Sheriff is able to kill the Werewolf | Toggle | False |
+| Sheriff Kill Cooldown | The cooldown on the Sheriff's kill button | Time | 25s |
+| Sheriff can report who they've killed | Whether the Sheriff is able to report their own kills | Toggle | True |
+
+## Vampire Hunter
+The Vampire Hunter is a Crewmate role which can hunt Vampires.\
+Their job is to kill all Vampires.\
+Once all Vampires are dead they turn into a different Crewmate role after the following meeting.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Vampire Hunter | The percentage probability of the Vampire Hunter appearing | Percentage | 0% |
+| Stake Cooldown | The cooldown of the Vampire Hunter's Stake button | Time | 25s |
+| Max Failed Stakes Per Game | The amount of times the Stake ability can be used per game incorrectly | Number | 5 |
+| Can Stake Round One | If the Vampire Hunter can stake players on the first round | Toggle | False |
+| Self Kill On Failure To Kill A Vamp With All Stakes | Whether the Vampire Hunter will die if they fail to stake any Vampires | Toggle | False |
+| Vampire Hunter becomes on Vampire Death | Which role the Vampire Hunter becomes when all Vampires die | Crewmate / Sheriff / Veteran / Vigilante | Crewmate |
+
+## Veteran
+The Veteran is a Crewmate that can go on alert.\
+When the Veteran is on alert, anyone, whether crew, neutral or impostor, if they interact with the Veteran, they die.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Veteran | The percentage probability of the Veteran appearing | Percentage | 0% |
+| Can Be Killed On Alert | Whether the Veteran dies when someone tries to kill them when they're on alert | Toggle | False |
+| Alert Cooldown | The cooldown on the Veteran's alert button. | Time | 5s |
+| Alert Duration | The duration of the alert | Time | 25s |
+| Maximum Number of Alerts | The number of times the Veteran can alert throughout the game | Number | 3 |
+
+## Vigilante
+The Vigilante is a Crewmate that can kill during meetings.\
+During meetings, the Vigilante can choose to kill someone by guessing their role, however, if they guess incorrectly, they die instead.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Vigilante | The percentage probability of the Vigilante appearing | Percentage | 0% |
+| Vigilante Kill | The number of kill the Vigilante can do with his ability | Number | 1 |
+| Vigilante Multiple Kill  | Whether the Vigilante can kill more than once per meeting | Toggle | False |
+| Vigilante Guess Neutral Benign  | Whether the Vigilante can Guess Neutral Benign roles | Toggle | False |
+| Vigilante Guess Neutral Evil  | Whether the Vigilante can Guess Neutral Evil roles | Toggle | False |
+| Vigilante Guess Neutral Killing  | Whether the Vigilante can Guess Neutral Killing roles | Toggle | False |
+| Vigilante Guess Lovers  | Whether the Vigilante can Guess Lovers | Toggle | False |
+
+## Altruist
+The Altruist is a Crewmate that is capable of reviving dead players.\
+Upon finding a dead body, the Altruist can hit their revive button, risking sacrificing themselves for the revival of another player.\
+If enabled, the dead body disappears, so only the Altruist's body remains at the scene.\
+After a set period of time, the player will be resurrected, if the revival isn't interrupted.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Altruist | The percentage probability of the Altruist appearing | Percentage | 0% |
+| Altruist Revive Duration | The time it takes for the Altruist to revive a dead body | Time | 10s |
+| Target's body disappears on beginning of revive | Whether the dead body of the player the Altruist is reviving disappears upon revival | Toggle | False |
+
+## Medic
+The Medic is a Crewmate that can give any player a shield that will make them immortal until the Medic dies.\
+A Shielded player cannot be killed by anyone, unless by suicide.\
+If the Medic reports a dead body, they can get a report containing clues to the Killer's identity.\
+A report can contain the name of the killer or the color type (Darker/Lighter)
+
+### Colors
+| Darker | Lighter |
+|:----------:|:----------:|
+| Red | Pink |
+| Blue | Orange |
+| Green | Yellow |
+| Black | White |
+| Purple | Cyan |
+| Brown | Lime |
+| Maroon | Rose |
+| Gray | Banana |
+| Tan | Coral |
+| Watermelon | Sky Blue | 
+| Chocolate | Beige |
+| Magenta | Turquoise |
+| Olive | Lilac |
+| Plum | Azure |
+| Jungle | Mint |
+| Macau | Chartreuse |
+| Tawny | Gold |
+| | Rainbow |
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Medic | The percentage probability of the Medic appearing | Percentage | 0% |
+| Show Shielded Player | Who should be able to see who is Shielded | Self / Medic / Self + Medic / Everyone | Self |
+| Show Medic Reports | Whether the Medic should get information when reporting a body | Toggle | True |
+| Time Where Medic Reports Will Have Name | If a body has been dead for shorter than this amount, the Medic's report will contain the killer's name | Time | 0s |
+| Time Where Medic Reports Will Have Color Type | If a body has been dead for shorter than this amount, the Medic's report will have the type of color | Time | 15s |
+| Who gets murder attempt indicator | Who will receive an indicator when someone tries to Kill them | Medic / Shielded / Everyone / Nobody | Medic |
+| Shield breaks on murder attempt | Whether the Shield breaks when someone attempts to Kill them | Toggle | False |
+
+## Engineer
+The Engineer is a Crewmate that can fix sabotages from anywhere on the map.\
+They can use vents to get across the map easily.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Engineer | The percentage probability of the Engineer appearing | Percentage | 0% |
+| Maximum Fixes | The number of times the Engineer can fix a sabotage | Number | 5 |
+
+## Imitator
+The Imitator is a Crewmate that can mimic dead crewamtes.\
+During meetings the Imitator can select who they are going to imitate the following round from the dead.\
+They can choose to use each dead players as many times as they wish.\
+It should be noted the Imitator can not imitate all crew roles.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Imitator | The percentage probability of the Imitator appearing | Percentage | 0% |
+
+## Mayor
+The Mayor is a Crewmate that can reveal themself to everyone.\
+Once revealed the Mayor cannot be assassinated, gains an additional 2 votes and everyone can see that they are the Mayor.\
+As a consequence of revealing, they have half vision when lights are on.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Mayor | The percentage probability of the Mayor appearing | Percentage | 0% |
+
+## Medium
+The Medium is a Crewmate that can see ghosts.\
+During each round the Medium has an ability called Mediate.\
+If the Medium uses this ability and no one is dead, nothing will happen.\
+However, if someone is dead, the Medium and the dead player will be able to see each other and communicate from beyond the grave!
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Medium | The percentage probability of the Medium appearing | Percentage | 0% |
+| Mediate Cooldown | The cooldown of the Medium's Mediate button | Time | 10s |
+| Reveal Appearance of Mediate Target | Whether the Ghosts will show as themselves, or camouflaged | Toggle | True |
+| Reveal the Medium to the Mediate Target | Whether the ghosts can see that the Medium is the Medium | Toggle | True |
+| Who is Revealed | Which players are revealed to the Medium | Oldest Dead / Newest Dead / All Dead | Oldest Dead |
+
+## Prosecutor
+The Prosecutor is a Crewmate that can once per game prosecute a player which results in them being exiled that meeting.\
+The Prosecutor can also see votes non-anonymously.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Prosecutor | The percentage probability of the Prosecutor appearing | Percentage | 0% |
+| Prosecutor Dies When They Exile A Crewmate | Whether the Prosecutor also gets exiled when they exile a Crewmate | Toggle | False |
+
+## Swapper
+The Swapper is a Crewmate that can swap the votes on 2 players during a meeting.\
+All the votes for the first player will instead be counted towards the second player and vice versa.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Swapper | The percentage probability of the Swapper appearing | Percentage | 0% |
+| Swapper Can Button | Whether the Swapper Can Press the Button | Toggle | True |
+
+## Transporter
+The Transporter is a Crewmate that can change the locations of two random players at will.\
+Players who have been transported are alerted with a blue flash on their screen.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Transporter | The percentage probability of the Transporter appearing | Percentage | 0% |
+| Transport Cooldown | The cooldown of the Transporter's transport ability | Time | 25s |
+| Max Uses | The amount of times the Transport ability can be used | Number | 5 |
+| Transporter can use Vitals | Whether the Transporter has the ability to use Vitals | Toggle | False |
+
+## Amnesiac
+The Amnesiac is a Neutral role with no win condition.\
+They have zero tasks and are essentially roleless.\
+However, they can remember a role by finding a dead player.\
+Once they remember their role, they go on to try win with their new win condition.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Amnesiac | The percentage probability of the Amnesiac appearing | Percentage | 0% |
+| Amnesiac Gets Arrows | Whether the Amnesiac has arrows pointing to dead bodies | Toggle | False |
+| Arrow Appear Delay | The delay of the arrows appearing after the person died | Time | 5s |
+
+## Guardian Angel
+The Guardian Angel is a Neutral role which aligns with the faction of their target.\
+Their job is to protect their target at all costs.\
+If their target loses, they lose.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Guardian Angel | The percentage probability of the Guardian Angel appearing | Percentage | 0% |
+| Protect Cooldown | The cooldown of the Guardian Angel's Protect button | Time | 25s |
+| Protect Duration | How long The Guardian Angel's Protect lasts | Time | 10s |
+| Kill Cooldown Reset on Attack | The attackers kill cooldown after they attacked the protected target | Time | 2.5s |
+| Max Uses | The amount of times the Protect ability can be used | Number | 5 |
+| Show Protected Player | Who should be able to see who is Protected | Self / GA / Self + GA / Everyone | Self |
+| Guardian Angel becomes on Target Dead | Which role the Guardian Angel becomes when their target dies | Crewmate / Amnesiac / Survivor / Jester | Crewmate |
+| Target Knows GA Exists | Whether the GA's Target knows they have a GA | Toggle | False |
+| GA Knows Targets Role | Whether the GA knows their target's role | Toggle | False |
+| Odds Of Target Being Evil | The chances of the Guardian Angel's target being evil | Percentage | 20% |
+
+## Survivor
+The Survivor is a Neutral role which can win by simply surviving.\
+However, if Lovers, or a Neutral Evil role wins the game, the survivor loses.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Survivor | The percentage probability of the Survivor appearing | Percentage | 0% |
+| Vest Cooldown | The cooldown of the Survivor's Vest button | Time | 25s |
+| Vest Duration | How long The Survivor's Vest lasts | Time | 10s |
+| Kill Cooldown Reset on Attack | The attackers kill cooldown after they attacked the veste Survivor | Time | 2.5s |
+| Max Uses | The amount of times the Vest ability can be used | Number | 5 |
+
+## Doomsayer
+The Doomsayer is a Neutral role with its own win condition.\
+Their goal is to assassinate a certain number of players.\
+Once done so they win the game.\
+They have an additional observe ability that hints towards certain player's roles.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Doomsayer | The percentage probability of the Doomsayer appearing | Percentage | 0% |
+| Observe Cooldown | The Cooldown of the Doomsayer's Observe button | Time | 25s |
+| Doomsayer Guess Neutral Benign  | Whether the Doomsayer can Guess Neutral Benign roles | Toggle | False |
+| Doomsayer Guess Neutral Evil  | Whether the Doomsayer can Guess Neutral Evil roles | Toggle | False |
+| Doomsayer Guess Neutral Killing  | Whether the Doomsayer can Guess Neutral Killing roles | Toggle | False |
+| Doomsayer Guess Impostors  | Whether the Doomsayer can Guess Impostor roles | Toggle | False |
+| Doomsayer Can Guess After Voting  | Whether the Doomsayer can Guess after voting | Toggle | False |
+| Number Of Doomsayer Kills To Win | The amount of kills in order for the Doomsayer to win | Number | 3 |
+
+## Executioner
+The Executioner is a Neutral role with its own win condition.\
+Their goal is to vote out a player, specified in the beginning of a game.\
+If that player gets voted out, they win the game.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Executioner | The percentage probability of the Executioner appearing | Percentage | 0% |
+| Executioner becomes on Target Dead | Which role the Executioner becomes when their target dies | Crewmate / Amnesiac / Survivor / Jester | Crewmate |
+| Executioner Can Button | Whether the Executioner Can Press the Button | Toggle | True |
+| Executioner Torment On Victory | Whether the Executioner can torment someone when they win | Toggle | True |
+
+## Jester
+The Jester is a Neutral role with its own win condition.\
+If they are voted out after a meeting, the game finishes and they win.\
+However, the Jester does not win if the Crewmates, Impostors or another Neutral role wins.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Jester | The percentage probability of the Jester appearing | Percentage | 0% |
+| Jester Can Button | Whether the Jester Can Press the Button | Toggle | True |
+| Jester Can Vent | Whether the Jester Can Vent | Toggle | False |
+| Jester Has Impostor Vision | Whether the Jester Has Impostor Vision | Toggle | False |
+| Jester Haunt On Victory | Whether the Jester can haunt someone when they win | Toggle | True |
+
+## Phantom
+The Phantom is a Neutral role with its own win condition.\
+They become half-invisible when they die and has to complete all their tasks without getting caught.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Phantom | The percentage probability of the Phantom appearing | Percentage | 0% |
+| When Phantom Can Be Clicked | The amount of tasks remaining when the Phantom Can Be Clicked | Number | 5 |
+| Phantom Spook On Victory | Whether the Phantom can spook someone when they win | Toggle | True |
+
+## Arsonist
+The Arsonist is a Neutral role with its own win condition.\
+They have two abilities, one is to douse other players with gasoline.\
+The other is to ignite all doused players.\
+The Arsonist needs to be the last killer alive to win the game.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Arsonist | The percentage probability of the Arsonist appearing | Percentage | 0% |
+| Douse Cooldown | The cooldown of the Arsonist's Douse button | Time | 25s |
+| Maximum Alive Players Doused | The maximum amount of players that the Arsonist can have doused | Number | 5 |
+| Arsonist Has Impostor Vision | Whether the Arsonist Has Impostor Vision | Toggle | False |
+| Ignite Cooldown Removed When Arso Is Last Killer | Whether the Arsonist's Ignite Cooldown is removed when they're the final killer | Toggle | False |
+
+## Juggernaut
+The Juggernaut is a Neutral role with its own win condition.\
+The Juggernaut's special ability is that their kill cooldown reduces with each kill.\
+This means in theory the Juggernaut can have a 0 second kill cooldown!\
+The Juggernaut is also a hidden role, meaning it will show up randomly and can not be toggled by percentages like other roles.\
+The Juggernaut needs to be the last killer alive to win the game.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Juggernaut Kill Cooldown | The initial cooldown of the Juggernaut's Kill button | Time | 25s |
+| Reduced Kill Cooldown Per Kill | The amount of time removed from the Juggernaut's Kill Cooldown Per Kill | Time | 5s |
+| Juggernaut can Vent | Whether the Juggernaut can Vent | Toggle | False |
+
+## Plaguebearer
+The Plaguebearer is a Neutral role with its own win condition, as well as an ability to transform into another role.\
+The Plaguebearer has one ability, which allows them to infect other players.\
+Once infected, the infected player can go and infect other players via interacting with them.\
+Once all players are infected, the Plaguebearer becomes Pestilence.\
+The Pestilence is a unkillable force which can only be killed by being voted out, even their lover dying won't kill them.\
+The Plaguebearer or Pestilence needs to be the last killer alive to win the game.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Plaguebearer | The percentage probability of the Plaguebearer appearing | Percentage | 0% |
+| Infect Cooldown | The cooldown of the Plaguebearer's Infect button | Time | 25s |
+| Pestilence Kill Cooldown | The cooldown of the Pestilence's Kill button | Time | 25s |
+| Pestilence can Vent | Whether the Pestilence can Vent | Toggle | False |
+
+## The Glitch
+The Glitch is a Neutral role with its own win condition.\
+The Glitch's aim is to kill everyone and be the last person standing.\
+The Glitch can Hack players, resulting in them being unable to report bodies and do tasks.\
+Hacking prevents the hacked player from doing anything but walk around the map.\
+The Glitch can Mimic someone, which results in them looking exactly like the other person.
+
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| The Glitch | The percentage probability of The Glitch appearing | Percentage | 0% |
+| Mimic Cooldown | The cooldown of The Glitch's Mimic button | Time | 25s |
+| Mimic Duration | How long The Glitch can Mimic a player | Time | 10s |
+| Hack Cooldown | The cooldown of The Glitch's Hack button | Time | 25s |
+| Hack Duration | How long The Glitch can Hack a player | Time | 10s |
+| Glitch Kill Cooldown | The cooldown of the Glitch's Kill button | Time | 25s |
+| Glitch Hack Distance | How far away The Glitch can Hack someone from | Short / Normal / Long | Short |
+| Glitch can Vent | Whether the Glitch can Vent | Toggle | False |
+
+## Vampire
+The Vampire is a Neutral role with its own win condition.\
+The Vampire can convert or kill other players by biting them.\
+If the bitten player was a Crewmate they will turn into a Vampire (unless there are 2 Vampires alive)\
+Else they will kill the bitten player.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Vampire | The percentage probability of the Vampire appearing | Percentage | 0% |
+| Bite Cooldown | The cooldown of the Vampire's Bite button | Time | 25s |
+| Vampire Has Impostor Vision | Whether the Vampire Has Impostor Vision | Toggle | False |
+| Vampire Can Vent | Whether the Vampire Can Vent | Toggle | False |
+| New Vampire Can Assassinated | Whether the new Vampire can assassinate | Toggle | False |
+| Maximum Vampires Per Game | The maximum amount of players that can be Vampires | Number | 2 |
+| Can Convert Neutral Benign Roles | Whether Neutral Benign Roles can be turned into Vampires | Toggle | False |
+| Can Convert Neutral Evil Roles | Whether Neutral Evil Roles can be turned into Vampires | Toggle | False |
+
+## Werewolf
+The Werewolf is a Neutral role with its own win condition.\
+Although the Werwolf has a kill button, they can't use it unless they are Rampaged.\
+Once the Werewolf rampages they gain Impostor vision and the ability to kill.\
+However, unlike most killers their kill cooldown is really short.\
+The Werewolf needs to be the last killer alive to win the game.
+### Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Werewolf | The percentage probability of the Werewolf appearing | Percentage | 0% |
+| Rampage Cooldown | The cooldown of the Werewolf's Rampage button | Time | 25s |
+| Rampage Duration | The duration of the Werewolf's Rampage | Time | 25s |
+| Rampage Kill Cooldown | The cooldown of the Werewolf's Kill button | Time | 10s |
+| Werewolf can Vent when Rampaged | Whether the Werewolf can Vent when Rampaged | Toggle | False |
