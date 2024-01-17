@@ -729,3 +729,174 @@ Game Options
 | Undertaker Speed While Dragging | How fast the Undertaker moves while dragging a body in comparison to normal | Multiplier | 0.75x |
 | Undertaker can Vent | Whether the Undertaker can Vent | Toggle | False |
 | Undertaker can Vent while Dragging | Whether the Undertaker can Vent when they are Dragging a Body | Toggle | False |
+
+# Crewmate Modifiers
+## Aftermath
+Killing the Aftermath forces their killer to use their ability (if they have one and it's not in use).
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Aftermath | The percentage probability of the Aftermath appearing | Percentage | 0% |
+
+-----------------------
+## Bait
+Killing the Bait makes the killer auto self-report.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Bait | The percentage probability of the Bait appearing | Percentage | 0% |
+| Bait Minimum Delay | The minimum time the killer of the Bait reports the body | Time | 0s |
+| Bait Maximum Delay | The maximum time the killer of the Bait reports the body | Time | 1s |
+
+-----------------------
+## Diseased
+Killing the Diseased increases the killer's kill cooldown.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Diseased | The percentage probability of the Diseased appearing | Percentage | 0% |
+| Kill Multiplier | How much the Kill Cooldown of the Impostor is increased by | Multiplier | 3x |
+
+-----------------------
+## Frosty
+Killing the Frosty slows the killer for a short duration.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Frosty | The percentage probability of the Frosty appearing | Percentage | 0% |
+| Chill Duration | The duration of the chill after killing the Frosty | Time | 10s |
+| Chill Start Speed | The start speed of the chill after killing the Frosty | Multiplier | 0.75x |
+
+-----------------------
+## Multitasker
+The Multitasker's tasks are transparent.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Multitasker | The percentage probability of the Multitasker appearing | Percentage | 0% |
+
+-----------------------
+## Torch
+The Torch's vision doesn't get reduced when the lights are sabotaged.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Torch | The percentage probability of the Torch appearing | Percentage | 0% |
+
+# Global Modifiers
+
+## Button Barry
+Button Barry has the ability to call a meeting from anywhere on the map, even during sabotages.
+They have the same amount of meetings as a regular player.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Button Barry | The percentage probability of Button Barry appearing | Percentage | 0% |
+
+-----------------------
+## Flash
+The Flash travels at a faster speed in comparison to a normal player.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Flash | The percentage probability of the Flash appearing | Percentage | 0% |
+| Speed | How fast the Flash moves in comparison to normal | Multiplier | 1.25x |
+
+-----------------------
+## Giant
+The Giant is a gigantic Crewmate, that has a decreased walk speed.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Giant | The percentage probability of the Giant appearing | Percentage | 0% |
+| Speed | How fast the Giant moves in comparison to normal | Multiplier | 0.75x |
+
+-----------------------
+## Lovers
+The Lovers are two players who are linked together.\
+These two players get picked randomly between Crewmates and Impostors.\
+They gain the primary objective to stay alive together.\
+If they are both among the last 3 players, they win.\
+In order to do so, they gain access to a private chat, only visible by them in between meetings.\
+However, they can also win with their respective team, hence why the Lovers do not know the role of the other lover.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Lovers | The percentage probability of the Lovers appearing | Percentage | 0% |
+| Both Lovers Die | Whether the other Lover automatically dies if the other does | Toggle | True |
+| Loving Impostor Probability | The chances of one lover being an Impostor | Percentage | 20% |
+| Neutral Roles Can Be Lovers | Whether a Lover can be a Neutral Role | Toggle | True |
+
+-----------------------
+## Radar
+The Radar is a crewmate who knows where the closest player is to them.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Radar | The percentage probability of the Radar appearing | Percentage | 0% |
+
+-----------------------
+## Sleuth
+The Sleuth is a crewmate who gains knowledge from reporting dead bodies.\
+During meetings the Sleuth can see the roles of all players in which they've reported.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Sleuth | The percentage probability of the Sleuth appearing | Percentage | 0% |
+
+-----------------------
+## Tiebreaker
+If any vote is a draw, the Tiebreaker's vote will go through.\
+If they voted another player, they will get voted out.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Tiebreaker | The percentage probability of the Tiebreaker appearing | Percentage | 0% |
+
+# Impostor Modifiers
+
+## Disperser
+The Disperser is an Impostor who has a 1 time use ability to send all players to a random vent.\
+This includes miner vents.\
+Does not appear on Airship or Submerged.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Disperser | The percentage probability of the Disperser appearing | Percentage | 0% |
+
+-----------------------
+## Double Shot
+Double Shot is an Impostor who gets an extra life when assassinating.\
+Once they use their life they are indicated with a red flash\
+and can no longer guess the person who they guessed wrong for the remainder of that meeting.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Double Shot| The percentage probability of Double Shot appearing | Percentage | 0% |
+
+-----------------------
+## Underdog
+The Underdog is an Impostor with a prolonged kill cooldown.\
+When they are the only remaining Impostor, they will have their kill cooldown shortened.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Underdog | The percentage probability of the Underdog appearing | Percentage | 0% |
+| Kill Cooldown Bonus | The amount of time added or removed from the Underdog's Kill Cooldown | Time | 5s |
+| Increased Kill Cooldown  | Whether the Underdog's Kill Cooldown is Increased when 2+ Imps are alive | Toggle | True |
