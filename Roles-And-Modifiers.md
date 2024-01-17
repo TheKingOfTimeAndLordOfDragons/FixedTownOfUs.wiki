@@ -1,4 +1,4 @@
-## Role and Modifier Table 
+# Role and Modifier Table 
 
 | **Crewmate Roles** | **Neutral Roles** | **Impostor Roles** | **Crewmate Modifiers** | **Global Modifiers** | **Impostor Modifiers** | **Game Modes** |
 |:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|
