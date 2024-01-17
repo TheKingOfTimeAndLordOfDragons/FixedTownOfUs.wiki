@@ -27,6 +27,8 @@
 | [Swapper](#swapper) | | | |
 | [Transporter](#transporter) | | | |
 
+# Crewmate Roles
+
 ## Aurial
 The Aurial is a Crewmate that can see the Auras of other players.\
 At the beginning of the game all players are white, once radiated enough the Aurial can see their alignment.\
@@ -378,6 +380,8 @@ Game Options
 | Transport Cooldown | The cooldown of the Transporter's transport ability | Time | 25s |
 | Max Uses | The amount of times the Transport ability can be used | Number | 5 |
 | Transporter can use Vitals | Whether the Transporter has the ability to use Vitals | Toggle | False |
+
+# Neutral Roles
 
 ## Amnesiac
 The Amnesiac is a Neutral role with no win condition.\
