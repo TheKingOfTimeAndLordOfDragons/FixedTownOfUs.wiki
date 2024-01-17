@@ -118,3 +118,9 @@
 # Block Game Ending Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
+| Power Crewmates Block Game End | - | Toggle | False |
+| Block Game End If Sheriff Is Alive | - | Toggle | False |
+| Block Game End If Veteran Is Alive | - | Toggle | False |
+| Block Game End If Mayor Is Alive | - | Toggle | False |
+| Block Game End If Swapper Is Alive | - | Toggle | False |
+| Block Game End If Crew Tiebreaker Is Alive | - | Toggle | False |
