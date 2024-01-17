@@ -1,31 +1,31 @@
 # Role and Modifier Table 
 
-| **Crewmate Roles** | **Neutral Roles** | **Impostor Roles** | **Crewmate Modifiers** | **Global Modifiers** | **Impostor Modifiers** | **Game Modes** |
-|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|
-| [Aurial](#aurial) | [Amnesiac](#amnesiac) | [Escapist](#escapist) | [Aftermath](#aftermath) | [Button Barry](#button-barry) | [Disperser](#disperser) | [Classic](#classic-game-mode) |
-| [Detective](#detective) | [Guardian Angel](#guardian-angel) | [Grenadier](#grenadier) | [Bait](#bait) | [Flash](#flash) | [Double Shot](#double-shot) | [All Any](#all-any-game-mode) |
-| [Haunter](#haunter) | [Survivor](#survivor) | [Morphling](#morphling) | [Diseased](#diseased) | [Giant](#giant) | [Underdog](#underdog) | [Killing Only](#killing-only-game-mode) |
-| [Investigator](#investigator) | [Doomsayer](#doomsayer) | [Swooper](#swooper) | [Frosty](#frosty) | [Radar](#radar) | | [Cultist](#cultist) |
-| [Mystic](#mystic) | [Executioner](#executioner) | [Venerer](#venerer) | [Multitasker](#multitasker) | [Lovers](#lovers) | | |
-| [Oracle](#oracle) | [Jester](#jester) | [Bomber](#bomber) | [Torch](#torch) | [Sleuth](#sleuth) | | |
-| [Seer](#seer) | [Phantom](#phantom) | [Traitor](#traitor) | [Tiebreaker](#tiebreaker) | | |
-| [Snitch](#snitch) | [Arsonist](#arsonist) | [Warlock](#warlock) | |
-| [Spy](#spy) | [Juggernaut](#juggernaut) | [Blackmailer](#blackmailer) | |
-| [Tracker](#tracker) | [Plaguebearer](#plaguebearer) | [Janitor](#janitor) | |
-| [Trapper](#trapper) | [The Glitch](#the-glitch) | [Miner](#miner) | |
-| [Sheriff](#sheriff) | [Vampire](#vampire) | [Undertaker](#undertaker) | |
-| [Vampire Hunter](#vampire-hunter) | [Werewolf](#werewolf) | | |
-| [Veteran](#veteran) | | | |
-| [Vigilante](#vigilante) | | | |
-| [Altruist](#altruist) | | | |
-| [Medic](#medic) | | | |
-| [Engineer](#engineer) | | | |
-| [Imitator](#imitator) | | | |
-| [Mayor](#mayor) | | | |
-| [Medium](#medium) | | | |
-| [Prosecutor](#prosecutor) | | | |
-| [Swapper](#swapper) | | | |
-| [Transporter](#transporter) | | | |
+| **Crewmate Roles** | **Neutral Roles** | **Impostor Roles** | **Crewmate Modifiers** | **Global Modifiers** | **Impostor Modifiers** |
+|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|
+| [Aurial](#aurial) | [Amnesiac](#amnesiac) | [Escapist](#escapist) | [Aftermath](#aftermath) | [Button Barry](#button-barry) | [Disperser](#disperser) |
+| [Detective](#detective) | [Guardian Angel](#guardian-angel) | [Grenadier](#grenadier) | [Bait](#bait) | [Flash](#flash) | [Double Shot](#double-shot) |
+| [Haunter](#haunter) | [Survivor](#survivor) | [Morphling](#morphling) | [Diseased](#diseased) | [Giant](#giant) | [Underdog](#underdog) |
+| [Investigator](#investigator) | [Doomsayer](#doomsayer) | [Swooper](#swooper) | [Frosty](#frosty) | [Radar](#radar) | |
+| [Mystic](#mystic) | [Executioner](#executioner) | [Venerer](#venerer) | [Multitasker](#multitasker) | [Lovers](#lovers) | | 
+| [Oracle](#oracle) | [Jester](#jester) | [Bomber](#bomber) | [Torch](#torch) | [Sleuth](#sleuth) | | 
+| [Seer](#seer) | [Phantom](#phantom) | [Traitor](#traitor) | [Tiebreaker](#tiebreaker) | | 
+| [Snitch](#snitch) | [Arsonist](#arsonist) | [Warlock](#warlock) | 
+| [Spy](#spy) | [Juggernaut](#juggernaut) | [Blackmailer](#blackmailer) | 
+| [Tracker](#tracker) | [Plaguebearer](#plaguebearer) | [Janitor](#janitor) | 
+| [Trapper](#trapper) | [The Glitch](#the-glitch) | [Miner](#miner) | 
+| [Sheriff](#sheriff) | [Vampire](#vampire) | [Undertaker](#undertaker) | 
+| [Vampire Hunter](#vampire-hunter) | [Werewolf](#werewolf) | | 
+| [Veteran](#veteran) | | | 
+| [Vigilante](#vigilante) | | | 
+| [Altruist](#altruist) | | | 
+| [Medic](#medic) | | | 
+| [Engineer](#engineer) | | | 
+| [Imitator](#imitator) | | | 
+| [Mayor](#mayor) | | | 
+| [Medium](#medium) | | | 
+| [Prosecutor](#prosecutor) | | | 
+| [Swapper](#swapper) | | | 
+| [Transporter](#transporter) | | | 
 
 # Crewmate Roles
 
