@@ -21,6 +21,7 @@
 | [Medic](#medic) | | | 
 | [Engineer](#engineer) | | | 
 | [Imitator](#imitator) | | | 
+| [Lighter](#lighter) | | | 
 | [Mayor](#mayor) | | | 
 | [Medium](#medium) | | | 
 | [Prosecutor](#prosecutor) | | | 
@@ -323,6 +324,18 @@ Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Imitator | The percentage probability of the Imitator appearing | Percentage | 0% |
+
+## Lighter
+The Lighter is a Crewmate that can temporarily increase their vision.
+
+Game Options
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Lighter | The percentage probability of the Lighter appearing | Percentage | 0% |
+| Lighter Mode Vision On Ability On | The multiplier by which the Lighter's vision will be multiplied when the ability is active | Multiplier | 1.25x |
+| Lighter Mode Vision On Ability Off | The multiplier by which the Lighter's vision will be multiplied when the ability is inactive | Multiplier | 0.75x |
+| Lighter Cooldown | The cooldown on the Lighter's light button. | Time | 30s |
+| Lighter Duration | The duration of the light | Time | 10s |
 
 ## Mayor
 The Mayor is a Crewmate that can reveal themself to everyone.\
