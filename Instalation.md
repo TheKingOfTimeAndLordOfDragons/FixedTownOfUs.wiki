@@ -12,9 +12,9 @@
 7. Click on `VERIFY INTEGRITY OF GAME FILES...`.
 8. Wait for Steam to download a clean version of Among Us.
 9. Duplicate the new Among Us Folder.
-10. Rename it to `Among Us - ATR`.
+10. Rename it to `Among Us - FTOU`.
 11. Double-click on the zip file you downloaded.
-12. Drag all the files from the zip file in the new ATR folder.
+12. Drag all the files from the zip file in the new FTOU folder.
 13. Finally, launch `Among Us.exe` from that folder.
 
 A first launch may take up to 5 minutes, so be patient if it doesn't launch immediately.
