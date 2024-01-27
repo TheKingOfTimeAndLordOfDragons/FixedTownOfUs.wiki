@@ -3,7 +3,7 @@
 - Steam or Epic Games
 
 ## Windows Installation Steam
-1. [Download](#releases) the All The Roles version corresponding to the installed Among Us version.
+1. [Download](#releases) the Fixed Town Of Us version corresponding to the installed Among Us version.
 2. Go to your Steam library.
 3. Right-click Among Us > click `Manage` > click `Browse local files`.
 4. In the File Explorer, delete the entire `Among Us` folder.
@@ -26,7 +26,7 @@ If the mod does not work and the version of Among Us that you see in the main me
 4. Reinstall the game and redo the mod installation, recreate your copy of the game if necessary
 
 ## Windows Installation Epic
-1. [Download](#releases) the All The Roles version corresponding to the installed Among Us version.
+1. [Download](#releases) the Fixed Town Of Us version corresponding to the installed Among Us version.
 2. Go to your Epic Games library.
 3. Find Among Us and click on the 3 dots `...` > click `Uninstall`.
 4. Confirm you want to Uninstall Among Us.
@@ -37,7 +37,7 @@ If the mod does not work and the version of Among Us that you see in the main me
 9. Click Yes on the Windows popup.
 10. Paste the folder path in Windows search bar.
 11. Click on Enter.
-12. Copy or move the contents of the All The Roles zip file into the AmongUs folder.
+12. Copy or move the contents of the Fixed Town Of Us zip file into the AmongUs folder.
 13. Finally, launch Among Us from Epic Games library.
 
 A first launch may take up to 5 minutes, so be patient if it doesn't launch immediately.
